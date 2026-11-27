@@ -13,7 +13,7 @@ body {
     "footer footer";
   gap: 1rem;
   padding: 1rem;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: system-ui, sans-serif;
   background-color: #f7f7f5;
   color: #111;
   line-height: 1.5;
@@ -51,7 +51,7 @@ nav ul {
   list-style: none;
 }
 
-nav li + li {
+nav li{
   margin-top: 0.5rem;
 }
 
@@ -73,40 +73,40 @@ main h2 {
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  grid-auto-rows: 215px;
+  grid-auto-columns: minmax(200px, 1fr);
+  grid-auto-rows: 200px;
   gap: 1rem;
 }
 
 .tile {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
   background-color: lavender;
   border: 2px solid steelblue;
   border-radius: 4px;
   overflow: hidden;
-  text-align: center;
 }
 
 .tile img,
 .tile figcaption {
-  grid-column: 1 / -1;
-  grid-row: 1 / -1;
+  grid-column: 1 / 1;
+  grid-row: 1 / 1;
 }
 
 .tile img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  display: block;
 }
 
 .tile figcaption {
   align-self: end;
-  padding: 0.75rem;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+  padding: 2rem 0.75rem 0.75rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
   color: white;
   font-weight: 700;
   font-size: 0.95rem;
-  text-align: left;
 }
 
 .featured {
