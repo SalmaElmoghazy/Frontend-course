@@ -1,0 +1,594 @@
+/* Basic Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    color: #20aa76;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Header */
+.site-header {
+    background-color: #0c4b33;
+    color: #ffffff;
+    padding: 16px 24px;
+}
+
+.header-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo:hover {
+    text-decoration: none;
+}
+
+.tagline {
+    color: #93d7b7;
+    font-size: 12px;
+    max-width: 175px;
+    line-height: 1.3;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.main-nav a {
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.main-nav a:hover {
+    color: #93d7b7;
+    text-decoration: none;
+}
+
+.nav-tools {
+    display: grid;
+    grid-template-columns: 150px auto;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-search {
+    background-color: #ffffff;
+    color: #333333;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-size: 12px;
+    width: 100%;
+    min-width: 0;
+}
+
+.nav-search::placeholder {
+    color: #666666;
+}
+
+.theme-btn {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #44b78b;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.theme-btn:hover {
+    background-color: #44b78b;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #092e20;
+    color: #ffffff;
+    padding: 56px 24px;
+    text-align: center;
+}
+
+.hero-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    display: grid;
+    justify-items: center;
+    gap: 24px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    font-weight: normal;
+    line-height: 1.4;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #44b78b;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #389e76;
+    text-decoration: none;
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 2px solid #44b78b;
+    color: #0c4b33;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-outline:hover {
+    background-color: #44b78b;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.btn-download {
+    display: block;
+    background-color: #44b78b;
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.btn-download:hover {
+    background-color: #389e76;
+    text-decoration: none;
+}
+
+/* Main Two-Column Layout */
+.page-body {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+/* Left Column */
+.main-content {
+    min-width: 0;
+    padding: 40px 32px 40px 24px;
+}
+
+.content-section {
+    margin-bottom: 40px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.content-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.content-section h2 {
+    font-size: 26px;
+    color: #0c4b33;
+    margin-bottom: 14px;
+}
+
+.content-section p {
+    margin-bottom: 16px;
+    color: #555555;
+}
+
+/* Feature List */
+.features-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 24px 0;
+}
+
+.feature-item {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    align-items: start;
+    gap: 16px;
+}
+
+.feature-icon {
+    width: 44px;
+    height: 44px;
+    background-color: #0c4b33;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    display: grid;
+    place-items: center;
+}
+
+.feature-text {
+    min-width: 0;
+}
+
+.feature-text h3 {
+    font-size: 18px;
+    color: #222222;
+    margin-bottom: 4px;
+}
+
+.feature-text p {
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+/* Community Cards Grid */
+.card-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.info-card {
+    display: block;
+    min-width: 0;
+    background-color: #20aa76;
+    border: 1px solid #20aa76;
+    border-radius: 4px;
+    padding: 20px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.info-card:hover {
+    background-color: #389e76;
+    text-decoration: none;
+}
+
+.info-card h3 {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    font-size: 14px;
+    color: #e6f4ee;
+    margin-bottom: 12px;
+}
+
+.card-link {
+    font-size: 14px;
+    font-weight: bold;
+    color: #93d7b7;
+}
+
+/* Right Sidebar */
+.sidebar {
+    min-width: 0;
+    background-color: #f8f8f8;
+    border-left: 1px solid #e5e5e5;
+    padding: 40px 24px;
+    display: grid;
+    align-content: start;
+    gap: 32px;
+}
+
+.sidebar-box h3 {
+    font-size: 18px;
+    color: #0c4b33;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.sidebar-box p {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 12px;
+}
+
+.small-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.news-item {
+    margin-bottom: 18px;
+}
+
+.news-item:last-child {
+    margin-bottom: 0;
+}
+
+.news-title {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.news-date {
+    font-size: 12px;
+    color: #888888;
+    margin-bottom: 6px;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #0c4b33;
+    color: #ffffff;
+}
+
+.footer-links {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 36px 24px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+}
+
+.footer-col {
+    min-width: 0;
+    display: grid;
+    align-content: start;
+    gap: 8px;
+}
+
+.footer-col h4 {
+    font-size: 15px;
+    color: #93d7b7;
+    margin-bottom: 4px;
+}
+
+.footer-col a {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    color: #93d7b7;
+}
+
+.footer-bottom {
+    background-color: #092e20;
+    padding: 18px 24px;
+}
+
+.footer-bottom-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    color: #93d7b7;
+}
+
+.footer-logo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* =========================================
+   Medium Screen: 900px and below
+   ========================================= */
+@media (max-width: 900px) {
+    /* Row 1: Logo + Nav links; Row 2: Search + Theme button */
+    .header-inner {
+        grid-template-columns: auto 1fr;
+        gap: 12px;
+    }
+
+    .tagline {
+        max-width: 135px;
+        font-size: 11px;
+    }
+
+    .main-nav {
+        justify-content: flex-end;
+        gap: 10px;
+    }
+
+    .nav-tools {
+        grid-column: 1 / -1;
+        grid-template-columns: 1fr auto;
+        gap: 10px;
+    }
+
+    .theme-btn {
+        padding: 5px 16px;
+    }
+
+    /* Put the sidebar under the main content (one column) */
+    .page-body {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        padding: 32px 24px;
+    }
+
+    .sidebar {
+        border-left: none;
+        border-top: 1px solid #e5e5e5;
+        padding: 32px 24px;
+    }
+
+    /* Stack the three features one under the other */
+    .features-list {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    /* Wrap footer link columns into 3 columns */
+    .footer-links {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* =========================================
+   Mobile Screen: 425px and below
+   ========================================= */
+@media (max-width: 425px) {
+    /* Stack header items into a single column */
+    .site-header {
+        padding: 14px 16px;
+    }
+
+    .header-inner {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .brand {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+
+    .tagline {
+        max-width: 100%;
+    }
+
+    /* Turn the nav links into a simple vertical list */
+    .main-nav {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .main-nav a {
+        display: block;
+        width: 100%;
+        padding: 8px 10px;
+        background-color: #092e20;
+        border-radius: 4px;
+        text-align: center;
+    }
+
+    /* Stack search and theme button full width */
+    .nav-tools {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .theme-btn {
+        width: 100%;
+        padding: 8px;
+    }
+
+    /* Reduce hero heading size and section padding */
+    .hero {
+        padding: 32px 16px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .main-content {
+        padding: 24px 16px;
+    }
+
+    .content-section {
+        margin-bottom: 24px;
+        padding-bottom: 20px;
+    }
+
+    .content-section h2 {
+        font-size: 22px;
+    }
+
+    .sidebar {
+        padding: 24px 16px;
+        gap: 24px;
+    }
+
+    /* Make Learn more and primary buttons full width */
+    .btn-primary,
+    .btn-outline {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Stack community cards and small links */
+    .card-row {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .small-links {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    /* Stack the footer link columns one under the other */
+    .footer-links {
+        grid-template-columns: 1fr;
+        padding: 24px 16px;
+        gap: 20px;
+    }
+
+    .footer-bottom {
+        padding: 16px;
+    }
+
+    .footer-bottom-inner {
+        grid-template-columns: 1fr;
+        justify-items: start;
+        gap: 8px;
+    }
+}
